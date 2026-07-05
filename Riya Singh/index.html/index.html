@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Riya Singh | Data Analyst Portfolio</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:'Poppins',sans-serif;
+        }
+
+        body{
+            background:#0f172a;
+            color:#fff;
+            line-height:1.6;
+        }
+
+        header{
+            background:#111827;
+            padding:20px 8%;
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            position:sticky;
+            top:0;
+        }
+
+        .logo{
+            font-size:28px;
+            font-weight:bold;
+            color:#facc15;
+        }
+
+        nav a{
+            color:white;
+            text-decoration:none;
+            margin-left:25px;
+            transition:.3s;
+        }
+
+        nav a:hover{
+            color:#facc15;
+        }
+
+        .hero{
+            height:90vh;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            text-align:center;
+            padding:30px;
+        }
+
+        .hero h1{
+            font-size:60px;
+        }
+
+        .hero span{
+            color:#facc15;
+        }
+
+        .hero p{
+            max-width:700px;
+            margin:20px auto;
+            color:#cbd5e1;
+        }
+
+        .btn{
+            display:inline-block;
+            margin-top:20px;
+            padding:14px 35px;
+            background:#facc15;
+            color:#111;
+            text-decoration:none;
+            font-weight:bold;
+            border-radius:8px;
+        }
+
+        section{
+            padding:80px 8%;
+        }
+
+        h2{
+            text-align:center;
+            color:#facc15;
+            margin-bottom:40px;
+            font-size:36px;
+        }
+
+        .about{
+            text-align:center;
+            max-width:900px;
+            margin:auto;
+            color:#d1d5db;
+        }
+
+        .skills{
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+            gap:20px;
+        }
+
+        .skill{
+            background:#1e293b;
+            padding:25px;
+            text-align:center;
+            border-radius:10px;
+            transition:.3s;
+        }
+
+        .skill:hover{
+            transform:translateY(-8px);
+        }
+
+        .projects{
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+            gap:25px;
+        }
+
+        .card{
+            background:#1e293b;
+            border-radius:12px;
+            overflow:hidden;
+            transition:.3s;
+        }
+
+        .card:hover{
+            transform:translateY(-8px);
+        }
+
+        .card img{
+            width:100%;
+        }
+
+        .card-content{
+            padding:20px;
+        }
+
+        .card h3{
+            color:#facc15;
+            margin-bottom:10px;
+        }
+
+        footer{
+            text-align:center;
+            padding:30px;
+            background:#111827;
+            color:#94a3b8;
+        }
+
+        .contact{
+            text-align:center;
+        }
+
+        .contact a{
+            color:#facc15;
+            text-decoration:none;
+        }
+
+    </style>
+
+</head>
+<body>
+
+<header>
+
+<div class="logo">Riya Singh</div>
+
+<nav>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+</nav>
+
+</header>
+
+<section class="hero">
+
+<div>
+
+<h1>Hello, I'm <span>Riya Singh</span></h1>
+
+<p>
+Data Analyst | Power BI Developer | SQL Developer | Excel Expert | Python Enthusiast
+
+I build professional dashboards, analyze business data, and transform raw information into meaningful insights.
+</p>
+
+<a href="#projects" class="btn">View Portfolio</a>
+
+</div>
+
+</section>
+
+<section id="about">
+
+<h2>About Me</h2>
+
+<p class="about">
+
+I'm a passionate Data Analyst with experience in Excel, SQL, Power BI, Python, and Business Intelligence. I enjoy solving business problems using data visualization and interactive dashboards.
+
+</p>
+
+</section>
+
+<section id="skills">
+
+<h2>Skills</h2>
+
+<div class="skills">
+
+<div class="skill">Excel</div>
+
+<div class="skill">Power BI</div>
+
+<div class="skill">SQL</div>
+
+<div class="skill">Python</div>
+
+<div class="skill">Pandas</div>
+
+<div class="skill">NumPy</div>
+
+<div class="skill">Power Query</div>
+
+<div class="skill">HTML & CSS</div>
+
+</div>
+
+</section>
+
+<section id="projects">
+
+<h2>Projects</h2>
+
+<div class="projects">
+
+<div class="card">
+
+<img src="images/ecommerce.jpg" alt="Project">
+
+<div class="card-content">
+
+<h3>E-Commerce Dashboard</h3>
+
+<p>Professional Power BI Dashboard with KPI, Sales, Profit and Customer Insights.</p>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<img src="images/healthcare.jpg" alt="Project">
+
+<div class="card-content">
+
+<h3>Healthcare Dashboard</h3>
+
+<p>Hospital Analytics Dashboard built using Power BI and Excel.</p>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<img src="images/ipl.jpg" alt="Project">
+
+<div class="card-content">
+
+<h3>IPL Data Analytics</h3>
+
+<p>Interactive Dashboard analyzing IPL Teams, Players and Match Statistics.</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="contact">
+
+<h2>Contact</h2>
+
+<div class="contact">
+
+<p>Email</p>
+
+<p>
+<a href="mailto:rs5310027@gmail.com">rs5310027@gmail.com</a>
+</p>
+
+<br>
+
+<p>LinkedIn</p>
+
+<p>
+<a href="https://www.linkedin.com/in/riya-singh-ab2" target="_blank">
+linkedin.com/in/riya-singh-ab2
+</a>
+</p>
+
+<br>
+
+<p>GitHub</p>
+
+<p>
+<a href="https://github.com/YOUR_USERNAME" target="_blank">
+github.com/YOUR_USERNAME
+</a>
+</p>
+
+</div>
+
+</section>
+
+<footer>
+
+© 2026 Riya Singh | Data Analyst Portfolio
+
+</footer>
+
+</body>
+</html>
